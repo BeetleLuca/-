@@ -1,4 +1,4 @@
-<div align="center">
+<img width="1440" height="1170" alt="image" src="https://github.com/user-attachments/assets/51f78fef-edaf-426c-81e6-91ff75c0a7bd" /><div align="center">
 
 # 🎓 人力资源管理专业实训资料库（HRM Practical Training Hub）
 
@@ -280,7 +280,7 @@ flowchart LR
 3. 如果这些资料对你的课程学习、竞赛备赛或求职面试有帮助，欢迎点亮右上角的 **⭐ Star**，让更多有需要的同学看到！
 
 <!-- 可按需填写个人联系方式 -->
-> 📬 **联系作者**：欢迎通过 [GitHub Issues](https://github.com/<YOUR_USERNAME>/<YOUR_REPO>/issues) 留言交流（也可在此补充你的邮箱或个人主页）。
+> 📬 **联系作者**：欢迎通过 [GitHub Issues](https://github.com/<YOUR_USERNAME>/<YOUR_REPO>/issues) 留言交流或邮件投递至beetleluca@foxmail.com。
 
 ---
 
