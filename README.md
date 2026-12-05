@@ -250,8 +250,7 @@ flowchart LR
   点击上方目录链接进入对应文件夹，PDF 文件可直接在 GitHub 网页端预览；如需仅下载某一个子目录，可使用 [DownGit](https://minhaskamal.github.io/DownGit/) 粘贴该目录链接一键打包下载。
 - **方式二：完整克隆到本地**
   ```bash
-  # 请将下方仓库地址替换为你实际的 GitHub 仓库 URL
-  git clone https://github.com/<YOUR_USERNAME>/<YOUR_REPO>.git
+  git clone https://github.com/BeetleLuca/HRM-PracticalTrainingHub.git
   ```
 - **方式三：打包下载 ZIP**
   点击页面右上角绿色 **`<> Code`** 按钮 → 选择 **`Download ZIP`**。
