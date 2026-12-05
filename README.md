@@ -12,9 +12,9 @@
 
 <!-- 上传到 GitHub 后，将下方链接中的 <YOUR_USERNAME>/<YOUR_REPO> 替换为你的真实仓库路径即可显示动态徽章 -->
 <!--
-![GitHub stars](https://img.shields.io/github/stars/<YOUR_USERNAME>/<YOUR_REPO>?style=social)
-![GitHub forks](https://img.shields.io/github/forks/<YOUR_USERNAME>/<YOUR_REPO>?style=social)
-![GitHub last commit](https://img.shields.io/github/last-commit/<YOUR_USERNAME>/<YOUR_REPO>)
+![GitHub stars](https://img.shields.io/github/stars/BeetleLuca/HRM-PracticalTrainingHub?style=social)
+![GitHub forks](https://img.shields.io/github/forks/BeetleLuca/HRM-PracticalTrainingHub?style=social)
+![GitHub last commit](https://img.shields.io/github/last-commit/BeetleLuca/HRM-PracticalTrainingHub)
 -->
 
 [📌 项目简介](#-项目简介) · [🗺️ 模块全景](#-模块全景与目录导航) · [✨ 核心亮点](#-核心亮点) · [📂 目录结构](#-仓库目录结构) · [📚 详细清单](#-各模块资源详细清单) · [🚀 使用指南](#-快速使用指南) · [⚖️ 版权声明](#-版权与免责声明)
