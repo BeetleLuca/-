@@ -1,0 +1,2434 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html id="pdf-web">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>综合实训报告</title>
+    <style type="text/css">
+        body {
+            margin: 0px !important;
+            font-family: "微软雅黑" !important;
+            font-size: 14px;
+            text-align: justify;
+        }
+
+        .clear {
+            clear: both !important;
+        }
+
+        /*842×595*/
+
+        .main_body {
+            width: 900px;
+            margin: 0px auto;
+            color: rgb(67, 68, 68);
+        }
+
+        /*table*/
+
+        /* table.jianli tr td { border: none; } */
+
+        table {
+            width: 100%;
+            /* border-collapse: collapse; */
+            /* border-spacing: 0; */
+        }
+
+        table thead th {
+            /* border: none; */
+            font-weight: 900;
+            padding: 5px;
+            color: #FFF;
+        }
+
+        table thead {
+            background-color: #428bca;
+        }
+
+        table thead th.center {
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        table tbody td {
+            border: none;
+            /* height: 30px !important; */
+            /* padding-top: 5px; */
+            /* padding-bottom: 5px; */
+            padding: 5px;
+        }
+
+        .tr-bg {
+            background-color: #f0f1f3;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .middle {
+            vertical-align: middle;
+        }
+
+        .col1 {
+            width: 8%;
+        }
+
+        .col2 {
+            width: 16%;
+        }
+
+        .col3 {
+            width: 24%;
+        }
+
+        .col4 {
+            width: 32%;
+        }
+
+        .col5 {
+            width: 40%;
+        }
+
+        .col6 {
+            width: 48%;
+        }
+
+        .col7 {
+            width: 56%;
+        }
+
+        .col8 {
+            width: 64%;
+        }
+
+        .col9 {
+            width: 72%;
+        }
+
+        .col10 {
+            width: 80%;
+        }
+
+        .col11 {
+            width: 88%;
+        }
+
+        .col12 {
+            width: 100%;
+        }
+
+        .padding-10 {
+            padding: 5px 10px;
+        }
+
+        /*首页*/
+
+        .them {
+            width: 500px;
+            margin: 250px auto 30px auto;
+            font-size: 32px;
+            color: #428bca;
+            font-weight: 800;
+            text-align: center;
+            line-height: 50px;
+        }
+
+        .logo {
+            text-align: right;
+        }
+
+        .logo img {
+            margin: 30px 0 0 0;
+            width: 96px;
+                
+        }
+
+        .banner {
+            width: 100%;
+            height: auto;
+            margin: 0 auto 10px auto;
+        }
+
+        .banner img {
+            width: 100%;
+        }
+
+        .devider {
+            border-top: 3px solid #428bca;
+            margin: 20px auto;
+        }
+
+        .student_info {
+            width: 300px;
+            line-height: 30px;
+            font-weight: 600;
+            font-size: 16px;
+            margin-right: 0;
+            margin-left: auto;
+            page-break-after: always;
+        }
+
+        /*具体信息*/
+
+        .title {
+            margin: 10px auto;
+            font-size: 20px;
+            /*font-weight: 900px;*/
+            color: #428bca;
+        }
+
+        .blue {
+            color: #428bca;
+        }
+
+        .blue-bg {
+            background-color: #428bca;
+            color: #FFF;
+            font-weight: 900;
+        }
+
+        .section {
+            margin: 20px auto;
+        }
+
+        .raw-html > * {
+            page-break-inside: avoid;
+        }
+
+        .span-title {
+            font-weight: bold;
+            background-color: #428bca;
+            color: white;
+            padding: 2px;
+        }
+
+        h2 {
+            color: #428bca;
+        }
+    </style>
+</head>
+<body>
+<div class="main_body">
+<!--封面 begin1-->
+<div class="wrapper_page">
+
+    <div class="logo">
+        <img src="data:image/png;base64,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"/>
+    </div>
+
+    <div class="clear"></div>
+    <div class="them">
+        踏瑞人力资源设计与对抗比赛平台综合实训报告
+    </div>
+    <div class="banner">
+        <img src="data:image/png;base64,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"/>
+    </div>
+
+    <div class="devider"></div>
+    <div class="student_info">
+        <div class="group_name">
+            <label>团队名称：</label>
+            <span>团队22</span>
+        </div>
+
+        <div class="group_members">
+            <label>团队成员：</label><span>2310620236，2310620237，2310620238</span>
+        </div>
+
+        <div class="group_members">
+            <label>班 级：</label>
+            <span>人力23级</span>
+        </div>
+
+        <div class="group_members">
+            <label>提交时间：</label><span>2026-11-11 19:06:56</span>
+        </div>
+
+    </div>
+
+</div>
+<!--封面 end-->
+<!--人力资源规划-->
+<div class="section">
+<h2>一、人力资源规划</h2>
+<table style="page-break-inside: avoid;">
+    <tr>
+        <td class="padding-10 blue" width="84">使命和愿景</td>
+        <td class="padding-10 blue" width="90"></td>
+        <td class="padding-10">生产符合既定标准的安全优质产品；与顾客、公司上下和供应商建立相互尊重和多赢的关系；公司上下每一位人员本着正直诚信的宗旨在公司内外与相关组织、机构、单位、团体和个人建立良好工作关系；增加认知、实干实作，从实践中学习，积累知识和经验；公司上下各级人员怀着热情共同朝向一致目标进发。</td>
+    </tr>
+</table>
+<table style="page-break-inside: avoid;">
+    <tr style="background-color: ">
+        <td class="padding-10 blue" width="84" rowspan="4" align="center" valign="middle">企业内外部经营环境分析</td>
+        <td class="padding-10 blue" width="90" align="center" valign="middle">优势</td>
+        <td class="padding-10 tr-bg">公司拥有现代化的办公楼及厂房，并拥有自己的玩具研发中心，其中包括数十名高级工程师和技术员。外聘行业协会和高等院校的著名人士作为公司的“客座顾问”，从外部来带来新思维和理念，从而培育内部人才和吸引外部人才，对课题探研及专项成果应用做出引导</td>
+    </tr>
+    <tr>
+        <td class="padding-10 blue" align="center" valign="middle">劣势</td>
+        <td class="padding-10">员工教育水平低，导致技能结构不尽人意。尤其是生产线员工技能水平不高。</td>
+    </tr>
+    <tr>
+        <td class="padding-10 blue" align="center" valign="middle">机会</td>
+        <td class="padding-10 tr-bg">15年伊始，酷拉皮卡公司与NR集团合作，共同研究，进一步引用和学习欧美教育理论精髓，借鉴欧美先进技术和经验，结合益智教育产品的特性，开发了一款软硬件结合的智能早教玩具-水水狗故事机。</td>
+    </tr>
+    <tr>
+        <td class="padding-10 blue" align="center" valign="middle">威胁</td>
+        <td class="padding-10">国内经济涨势减缓、原材料价格上涨、智能型玩具的冲击，AI智能科技时代发展对传统玩具行业冲击巨大</td>
+    </tr>
+</table>
+<table style="page-break-inside: avoid;">
+    <tr>
+        <td class="padding-10 blue" rowspan="2" align="center" width="84" valign="middle">发展战略、目标制定</td>
+        <td class="padding-10 blue" width="90" align="center" valign="middle">企业发展战略</td>
+        <td class="padding-10 tr-bg">提升整体综合能力，保持市场竞争力；成为现有客户最值得信赖可靠的供应商;加强产品综合竞争力，参考国内外大厂经验推动企业年度发展成才</td>
+    </tr>
+    <tr>
+        <td class="padding-10 blue" align="center" valign="middle">企业发展目标</td>
+        <td class="padding-10">开拓新客户，成为优秀的智能玩具生产商；为所有新老客户创造最大价值。</td>
+    </tr>
+</table>
+<table style="page-break-inside: avoid;">
+    <tr>
+        <td class="padding-10 blue" rowspan="3" align="center" valign="middle" width="84">部门战略目标分解</td>
+        <td class="padding-10 blue" align="center" valign="middle" width="90">生产部</td>
+        <td class="padding-10 tr-bg">生产符合既定标准的安全优质产品，提高产品抽检合格率，加强信息反馈</td>
+    </tr>
+    <tr>
+        <td class="padding-10 blue" align="center" valign="middle">销售部</td>
+        <td class="padding-10">与顾客、公司上下和供应商建立相互尊重和多赢的关系，拓宽部门发展空间</td>
+    </tr>
+    <tr>
+        <td class="padding-10 blue" align="center" valign="middle">研发部</td>
+        <td class="padding-10 tr-bg">不断进行新产品研发和技术创新活动，加强多部门协同发展</td>
+    </tr>
+</table>
+<br/>
+<table>
+    <thead>
+    <tr style="page-break-inside: avoid;">
+        <th class="center middle">#</th>
+        <th class="center middle">高级生产人员</th>
+        <th class="center middle">普通生产人员</th>
+        <th class="center middle">高级销售人员</th>
+        <th class="center middle">普通销售人员</th>
+        <th class="center middle">高级研发人员</th>
+        <th class="center middle">普通研发人员</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr style="page-break-inside: avoid;">
+        <td class="center middle blue">校园招聘</td>
+        <td class="center middle">-</td>
+        <td class="center middle">61</td>
+
+        <td class="center middle">-</td>
+        <td class="center middle">102</td>
+
+        <td class="center middle">-</td>
+        <td class="center middle">208</td>
+    </tr>
+
+    <tr style="page-break-inside: avoid;" class="tr-bg">
+        <td class="center middle blue">人才市场</td>
+        <td class="center middle">38</td>
+        <td class="center middle">59</td>
+
+        <td class="center middle">68</td>
+        <td class="center middle">60</td>
+
+        <td class="center middle">7</td>
+        <td class="center middle">70</td>
+    </tr>
+
+    <tr style="page-break-inside: avoid;">
+        <td class="center middle blue">媒体广告</td>
+        <td class="center middle">43</td>
+        <td class="center middle">40</td>
+
+        <td class="center middle">22</td>
+        <td class="center middle">68</td>
+
+        <td class="center middle">21</td>
+        <td class="center middle">72</td>
+    </tr>
+
+    <tr style="page-break-inside: avoid;" class="tr-bg">
+        <td class="center middle blue">猎头</td>
+        <td class="center middle">29</td>
+        <td class="center middle">-</td>
+
+        <td class="center middle">40</td>
+        <td class="center middle">-</td>
+
+        <td class="center middle">47</td>
+        <td class="center middle">-</td>
+    </tr>
+    </tbody>
+</table>
+<br/>
+<table style="table-layout: fixed">
+    <thead style="page-break-inside: avoid;">
+    <tr>
+        <th class="center">岗位</th>
+        <th class="center">本期在岗员工（人）</th>
+        <th class="center">平均效能（人）</th>
+        <th class="center">完成战略目标所需的在岗员工（人）</th>
+        <th class="center">计划在岗员工（人）</th>
+        <th class="center">离职</th>
+        <th class="center">辞退</th>
+        <th class="center" style="height: 77px !important;">本期人力<br/>资源净需求</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    <tr style="page-break-inside: avoid;">
+        <td class="center middle blue">高级生产人员</td>
+        <td class="center middle">35</td>
+
+        <td class="center middle">17150</td>
+
+        <td class="center middle">35</td>
+        <td class="center middle">35</td>
+        <td class="center middle">1</td>
+        <td class="center middle">0</td>
+
+        <td class="center middle">1</td>
+    </tr>
+    <tr style="page-break-inside: avoid;" class="tr-bg">
+        <td class="center middle blue">普通生产人员</td>
+        <td class="center middle">65</td>
+        <td class="center middle">25675</td>
+        <td class="center middle">65</td>
+        <td class="center middle">65</td>
+        <td class="center middle">2</td>
+        <td class="center middle">2</td>
+
+        <td class="center middle">4</td>
+    </tr>
+    <tr style="page-break-inside: avoid;">
+        <td class="center middle blue">高级销售人员</td>
+        <td class="center middle">25</td>
+        <td class="center middle">490000</td>
+        <td class="center middle">25</td>
+        <td class="center middle">25</td>
+        <td class="center middle">1</td>
+        <td class="center middle">1</td>
+
+        <td class="center middle">2</td>
+    </tr>
+    <tr style="page-break-inside: avoid;" class="tr-bg">
+        <td class="center middle blue">普通销售人员</td>
+        <td class="center middle">40</td>
+        <td class="center middle">51000</td>
+        <td class="center middle">40</td>
+        <td class="center middle">40</td>
+        <td class="center middle">0</td>
+        <td class="center middle">2</td>
+
+        <td class="center middle">2</td>
+    </tr>
+    <tr style="page-break-inside: avoid;">
+        <td class="center middle blue">高级研发人员</td>
+        <td class="center middle">15</td>
+        <td class="center middle">270000</td>
+        <td class="center middle">15</td>
+        <td class="center middle">15</td>
+        <td class="center middle">0</td>
+        <td class="center middle">0</td>
+
+        <td class="center middle">0</td>
+    </tr>
+    <tr style="page-break-inside: avoid;" class="tr-bg">
+        <td class="center middle blue">普通研发人员</td>
+        <td class="center middle">20</td>
+        <td class="center middle">230000</td>
+        <td class="center middle">20</td>
+        <td class="center middle">20</td>
+        <td class="center middle">3</td>
+        <td class="center middle">0</td>
+        <td class="center middle">3</td>
+
+    </tr>
+    </tbody>
+</table>
+</div>
+
+<!--工作分析-->
+<div class="section">
+    <h2>二、工作分析</h2>
+                <table style="page-break-inside: avoid;" class="jianli">
+                    <tr>
+                        <td class="middle col6 padding-10 blue" style="border-bottom: 1px solid #999999">
+                            <span style="font-size: large; font-weight: bold;">岗位：</span>
+                            <span>普通生产人员</span>
+                        </td>
+                        <td class="middle col6 padding-10 blue" style="border-bottom: 1px solid #999999">
+                            <span style="font-size: large; font-weight: bold;">部门：</span>
+                            <span>生产部</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="middle col6 padding-10" colspan="2">
+                            <span class="blue" style="font-size: 16px; font-weight: bold;">工作描述：</span>
+
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="middle col6 padding-10" colspan="2">
+                            <span class="blue">岗位使命：</span>
+                            按照企业计划和组内工作安排，按时、按质、按量的完成生产任务，保证公司为顾客提供高品质的智能故事机。
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="middle col6 padding-10" colspan="2">
+                            <span class="blue">工作职责：</span>
+                            1、根据公司计划，协同高级生产人员，认真完成生产任务，确保公司生产目标顺利完成；
+2、严格按照研发部技术要求，保证产品质量；
+3、加强成本意识，生产过程中严格进行对产品成本的控制；
+4、加强生产技能和专业知识的学习，提升技能熟练程度，提高工作效率；
+5、维护生产车间的秩序和整洁；
+6、与上级领导沟通、汇报工作进度、结果，以及工作中碰到的问题。
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="middle col6 padding-10" colspan="2">
+                            <span class="blue">工作协调关系：</span>
+                            部门内部：生产总监、高级生产人员
+公司内部：研发部门的品质部和设计部
+公司外部：/
+                        </td>
+                    </tr>
+                </table>
+                <table style="page-break-inside: avoid;" class="jianli">
+                    <tr>
+                        <td class="middle col6 padding-10" colspan="2">
+                            <span class="blue" style="font-size: 16px; font-weight: bold;">任职资格：</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="middle col6 padding-10" colspan="2">
+                            <span class="blue">教育水平：</span>
+                            高中/中专
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="middle col6 padding-10" colspan="2">
+                            <span class="blue">专业：</span>
+                            不限
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="middle col6 padding-10" colspan="2">
+                            <span class="blue">经验：</span>
+                            不限，1年以上相关工作经验者优先
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="middle col6 padding-10" colspan="2">
+                            <span class="blue">技能：</span>
+                            1、熟悉公司产品的生产工艺、生产流程；
+2、熟悉公司产品结构、性能，并能看懂相关图纸。
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="middle col6 padding-10" colspan="2">
+                            <span class="blue">身体素质：</span>
+                            无长期疾病、无残疾
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="middle col6 padding-10" colspan="2">
+                            <span class="blue">能力需求：</span>
+                            1、团队意识：团队意识强烈，善于协调合作；
+2、学习能力：乐于学习，不断补充相关知识和技巧，并学以致用。
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td class="middle col6 padding-10" colspan="2">
+                            <span class="blue">个性需求：</span>
+                            1、责任心：对待工作认真负责；
+2、细心。
+                        </td>
+                    </tr>
+                </table>
+                <table style="margin-bottom: 16px" class="jianli">
+                    <tr style="page-break-inside: avoid;">
+                        <td class="middle col6 padding-10" colspan="2">
+                            <span class="blue" style="font-size: 16px; font-weight: bold;">其他：</span>
+                        </td>
+                    </tr>
+
+                    <tr style="page-break-inside: avoid;">
+                        <td class="middle col6 padding-10" colspan="2">
+                            <span class="blue">劳动强度：</span>
+                            一般
+                        </td>
+                    </tr>
+
+                    <tr style="page-break-inside: avoid;">
+                        <td class="middle col6 padding-10" colspan="2">
+                            <span class="blue">工作自然环境：</span>
+                            自然环境：（√）温度；（  ）湿度；（√）照明度；（  ）异味；（√）粉尘；（√）噪音；（  ）震动；（  ）辐射。
+与环境接触的时间：长时间接触。
+                        </td>
+                    </tr>
+
+                    <tr style="page-break-inside: avoid;">
+                        <td class="middle col6 padding-10" colspan="2">
+                            <span class="blue">工作安全分析：</span>
+                            危险性：基本无危险，基本无职业病危险。
+危害程度：较小。
+事故的发生率：较小。
+                        </td>
+                    </tr>
+                </table>
+</div>
+
+<!--招聘与甄选-->
+<div>
+    <div class="section">
+        <h2>三、招聘与甄选</h2>
+        <table style="page-break-inside: avoid;">
+            <thead >
+            <tr >
+                <th class="center middle">招聘渠道</th>
+                <th class="center middle">解释</th>
+                <th class="center middle">选择</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr >
+                <td class="center middle blue">人才市场</td>
+                <td class="center middle">投入即可在该渠道招聘所有岗位。60000 元/次</td>
+                <td class="center middle">√</td>
+            </tr>
+            <tr class="tr-bg">
+                <td class="center middle blue">校园招聘</td>
+                <td class="center middle">投入即可在该渠道招聘所有岗位。30000 元/次</td>
+                <td class="center middle">√</td>
+            </tr>
+            <tr >
+                <td class="center middle blue">猎头</td>
+                <td class="center middle">按照招聘人数收费。20000 元/人</td>
+                <td class="center middle">√</td>
+            </tr>
+            <tr class="tr-bg">
+                <td class="center middle blue">媒体广告</td>
+                <td class="center middle">投入即可在该渠道招聘所有岗位。50000 元/次</td>
+                <td class="center middle">√</td>
+            </tr>
+            </tbody>
+        </table>
+        <br/>
+        <table style="page-break-inside: avoid;">
+            <thead >
+            <tr>
+                <th class="center">岗位</th>
+                <th class="center">普通员工</th>
+                <th class="center">高级员工</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr >
+                <td class="center middle blue">生产部</td>
+                <td class="center middle">65</td>
+                <td class="center middle">35</td>
+            </tr>
+            <tr class="tr-bg">
+                <td class="center middle blue">销售部</td>
+                <td class="center middle">40</td>
+                <td class="center middle">25</td>
+            </tr>
+            <tr >
+                <td class="center middle blue">研发部</td>
+                <td class="center middle">20</td>
+                <td class="center middle">15</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="section">
+
+
+                <div style="background-color: #428bca; padding: 5px; color: white;">
+                    <span style="font-size: 16px; font-weight: bold">岗位：</span>普通生产人员
+                </div>
+                    <div>
+                        <h4>1、结构化面试</h4>
+                        <div class="raw-html"><p>1.请用三分钟的时间，简单介绍一下自己。<br />
+2.之前有没有从事过玩具一线生产或者其他电子产品一线生产的工作？<br />
+3.之前的工作中存在哪些问题?<br />
+4.上一份工作你做了多久？什么原因让你放弃原来的工作？<br />
+5.你觉得怎么才能有效节约生产成本？</p>
+</div>
+                    </div>
+                <div style="background-color: #428bca; padding: 5px; color: white;">
+                    <span style="font-size: 16px; font-weight: bold">岗位：</span>高级生产人员
+                </div>
+                    <div>
+                        <h4>1、结构化面试</h4>
+                        <div class="raw-html"><p>1.请用三分钟的时间，简单介绍一下自己。<br />
+2.之前有没有从事过玩具一线生产或者其他电子产品一线生产的工作？<br />
+3.你以前生产过什么产品?其产能是多少？其关键工序有哪些?<br />
+4.之前的工作中存在哪些问题?<br />
+5.上一份工作你做了多久？什么原因让你放弃原来的工作？<br />
+6.你觉得怎么才能有效节约生产成本？<br />
+7.你能看懂设计图、生产需求书之类的文件吗？</p>
+</div>
+                    </div>
+                <div style="background-color: #428bca; padding: 5px; color: white;">
+                    <span style="font-size: 16px; font-weight: bold">岗位：</span>高级研发人员
+                </div>
+                    <div>
+                        <h4>1、笔试</h4>
+                        <div class="raw-html"><p>1.你在学习或工作中遇到过哪些技术难题？是如何攻克的？<br />
+2.项目中是否出现过需求变更或技术瓶颈？你是如何应对的？<br />
+3.请举例说明你曾提出的技术改进方案或创新想法，以及实施后的效果。<br />
+4.你在团队中更倾向于独立工作还是协作完成任务？为什么？</p>
+</div>
+                    </div>
+                    <div>
+                        <h4>2、结构化面试</h4>
+                        <div class="raw-html"></div>
+                    </div>
+                <div style="background-color: #428bca; padding: 5px; color: white;">
+                    <span style="font-size: 16px; font-weight: bold">岗位：</span>普通研发人员
+                </div>
+                    <div>
+                        <h4>1、笔试</h4>
+                        <div class="raw-html"><p>请简述：</p>
+
+<p>1.你在学习或工作中遇到过哪些技术难题？是如何攻克的？<br />
+2.项目中是否出现过需求变更或技术瓶颈？你是如何应对的？<br />
+3.请举例说明你曾提出的技术改进方案或创新想法，以及实施后的效果。</p>
+</div>
+                    </div>
+                    <div>
+                        <h4>2、结构化面试</h4>
+                        <div class="raw-html"></div>
+                    </div>
+                <div style="background-color: #428bca; padding: 5px; color: white;">
+                    <span style="font-size: 16px; font-weight: bold">岗位：</span>普通销售人员
+                </div>
+                    <div>
+                        <h4>1、结构化面试</h4>
+                        <div class="raw-html"><p>1、请简述你过去销售相关的工作经验。<br />
+2、为什么选择销售作为职业？你认为自己哪些特质适合这份工作？</p>
+</div>
+                    </div>
+                    <div>
+                        <h4>2、角色扮演</h4>
+                        <div class="raw-html"></div>
+                    </div>
+                <div style="background-color: #428bca; padding: 5px; color: white;">
+                    <span style="font-size: 16px; font-weight: bold">岗位：</span>高级销售人员
+                </div>
+                    <div>
+                        <h4>1、笔试</h4>
+                        <div class="raw-html"></div>
+                    </div>
+                    <div>
+                        <h4>2、结构化面试</h4>
+                        <div class="raw-html"><p>1、请简述你过去销售相关的工作经验。<br />
+2、为什么选择销售作为职业？<br />
+3、你认为自己哪些特质适合这份工作？<br />
+4、你如何理解&ldquo;销售&rdquo;的本质？</p>
+</div>
+                    </div>
+                    <div>
+                        <h4>3、角色扮演</h4>
+                        <div class="raw-html"></div>
+                    </div>
+
+
+    </div>
+</div>
+
+<!--绩效管理-->
+<div class="section">
+    <h2>四、绩效管理</h2>
+
+
+        <div style="margin: 10px auto; font-size: 18px; color: #428bca; border-bottom: 1px solid #999999; padding-bottom: 5px;">岗位：普通生产人员</div>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr class="blue-bg">
+                <td class="center" style="width: 10%">评价维度</td>
+                <td class="center" style="width: 20%">指标名称</td>
+                <td class="center" style="width: 20%">指标定义</td>
+                <td class="center" style="width: 10%">权重（%）</td>
+                <td class="center" style="width: 40%">等级</td>
+                
+            </tr>
+            </tbody>
+        </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="tr-bg">
+                        <td style="width: 10%" class=" center" rowspan="5">生产任务（自）</td>
+                        <td style="width: 20%" class=" center" rowspan="5">生产计划达成率（自）</td>
+                        <td style="width: 20%" class=" center" rowspan="5">员工个人是否能够完成公司按计划所分配任务。指个人实际产量与计划产量之间的比例。</td>
+                        <td style="width: 10%" class=" center" rowspan="5">40（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>生产计划达成率（自）＜90%</li>
+                                <li>90%≤生产计划达成率（自）＜100%</li>
+                                <li>100%≤生产计划达成率（自）＜110%</li>
+                                <li>110%≤生产计划达成率（自）＜120%</li>
+                                <li>生产计划达成率（自）≥120%</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="">
+                        <td style="width: 10%" class=" center" rowspan="5">学习任务</td>
+                        <td style="width: 20%" class=" center" rowspan="5">生产技能</td>
+                        <td style="width: 20%" class=" center" rowspan="5">在日常工作中总结经验，提升生产技能。以生产操作考核中的表现评分。</td>
+                        <td style="width: 10%" class=" center" rowspan="5">35（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>生产操作考核中，速度评分与质量评分有一项为F</li>
+                                <li>生产操作考核中，速度评分与质量评分均在E级或以上</li>
+                                <li>生产操作考核中，速度评分与质量评分均在D级或以上</li>
+                                <li>生产操作考核中，速度评分与质量评分均在C级或以上</li>
+                                <li>生产操作考核中，速度评分与质量评分均为A或B</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="tr-bg">
+                        <td style="width: 10%" class=" center" rowspan="5">沟通协调任务</td>
+                        <td style="width: 20%" class=" center" rowspan="5">工作汇报情况</td>
+                        <td style="width: 20%" class=" center" rowspan="5">指是否及时与上级领导沟通，汇报生产相关情况。</td>
+                        <td style="width: 10%" class=" center" rowspan="5">25（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>很少与上级领导沟通</li>
+                                <li>至少两周与上级领导沟通一次，汇报生产相关情况，汇报基本全面准确</li>
+                                <li>至少一周与上级领导沟通一次，汇报生产相关情况，汇报基本全面准确</li>
+                                <li>至少一周与上级领导沟通一次，汇报生产相关情况，汇报比较全面准确</li>
+                                <li>及时与上级领导沟通，汇报生产相关情况，情况汇报极准确详细</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+        <div style="margin: 10px auto; font-size: 18px; color: #428bca; border-bottom: 1px solid #999999; padding-bottom: 5px;">岗位：高级生产人员</div>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr class="blue-bg">
+                <td class="center" style="width: 10%">评价维度</td>
+                <td class="center" style="width: 20%">指标名称</td>
+                <td class="center" style="width: 20%">指标定义</td>
+                <td class="center" style="width: 10%">权重（%）</td>
+                <td class="center" style="width: 40%">等级</td>
+                
+            </tr>
+            </tbody>
+        </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="tr-bg">
+                        <td style="width: 10%" class=" center" rowspan="5">生产任务（自）</td>
+                        <td style="width: 20%" class=" center" rowspan="5">生产计划达成率（自）</td>
+                        <td style="width: 20%" class=" center" rowspan="5">员工个人是否能够完成公司按计划所分配任务。指个人实际产量与计划产量之间的比例。</td>
+                        <td style="width: 10%" class=" center" rowspan="5">40（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>生产计划达成率（自）＜90%</li>
+                                <li>90%≤生产计划达成率（自）＜100%</li>
+                                <li>100%≤生产计划达成率（自）＜110%</li>
+                                <li>110%≤生产计划达成率（自）＜120%</li>
+                                <li>生产计划达成率（自）≥120%</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="">
+                        <td style="width: 10%" class=" center" rowspan="5">管理任务（组内）</td>
+                        <td style="width: 20%" class=" center" rowspan="5">产品检验合格率（组内）</td>
+                        <td style="width: 20%" class=" center" rowspan="5">组内员工所生产产品是否达到公司质量要求。指小组被抽查的产品中合格产品所占比例。</td>
+                        <td style="width: 10%" class=" center" rowspan="5">35（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>产品检验合格率（组内）＜85%</li>
+                                <li>85%≤产品检验合格率（组内）＜90%</li>
+                                <li>90%≤产品检验合格率（组内）＜95%</li>
+                                <li>95%≤产品检验合格率（组内）＜100%</li>
+                                <li>产品检验合格率（组内）=100%</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="tr-bg">
+                        <td style="width: 10%" class=" center" rowspan="5">沟通协调任务</td>
+                        <td style="width: 20%" class=" center" rowspan="5">工作汇报情况</td>
+                        <td style="width: 20%" class=" center" rowspan="5">指是否及时与上级领导沟通，汇报生产相关情况。</td>
+                        <td style="width: 10%" class=" center" rowspan="5">25（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>很少与上级领导沟通</li>
+                                <li>至少两周与上级领导沟通一次，汇报生产相关情况，汇报基本全面准确</li>
+                                <li>至少一周与上级领导沟通一次，汇报生产相关情况，汇报基本全面准确</li>
+                                <li>至少一周与上级领导沟通一次，汇报生产相关情况，汇报比较全面准确</li>
+                                <li>及时与上级领导沟通，汇报生产相关情况，情况汇报极准确详细</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+        <div style="margin: 10px auto; font-size: 18px; color: #428bca; border-bottom: 1px solid #999999; padding-bottom: 5px;">岗位：高级研发人员</div>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr class="blue-bg">
+                <td class="center" style="width: 10%">评价维度</td>
+                <td class="center" style="width: 20%">指标名称</td>
+                <td class="center" style="width: 20%">指标定义</td>
+                <td class="center" style="width: 10%">权重（%）</td>
+                <td class="center" style="width: 40%">等级</td>
+                
+            </tr>
+            </tbody>
+        </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="tr-bg">
+                        <td style="width: 10%" class=" center" rowspan="5">产品研发任务</td>
+                        <td style="width: 20%" class=" center" rowspan="5">市场信息收集与调研</td>
+                        <td style="width: 20%" class=" center" rowspan="5">员工能否准确掌握市场动态，选择适合市场需求的研发方向。指市场信息是否收集全面，对市场发展的判断是否准确。</td>
+                        <td style="width: 10%" class=" center" rowspan="5">65（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>市场信息收集缺乏近期市场发展趋势相关的重要信息，对市场发展的判断也明显背离实际情况</li>
+                                <li>市场信息收集缺失较多，但包含市场发展趋势相关的重要信息，对市场发展的判断没有方向性的错误</li>
+                                <li>市场信息收集缺失部分区域或者部分时间段的非重点信息，对市场发展的判断基本准确</li>
+                                <li>市场信息收集较为全面，对市场发展的判断也基本准确</li>
+                                <li>市场信息收集十分全面，对市场发展的判断也极为准确</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="">
+                        <td style="width: 10%" class=" center" rowspan="5">专业素质培养</td>
+                        <td style="width: 20%" class=" center" rowspan="5">产品设计工具操作</td>
+                        <td style="width: 20%" class=" center" rowspan="5">指员工能否运用各种产品设计工具，熟练操作整个设计流程。依据本期产品设计工具使用的考核成绩打分。</td>
+                        <td style="width: 10%" class=" center" rowspan="5">25（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>季度产品设计工具操作考核得分＜86</li>
+                                <li>86≤季度产品设计工具操作考核得分＜90</li>
+                                <li>90≤季度产品设计工具操作考核得分＜94</li>
+                                <li>94≤季度产品设计工具操作考核得分＜98</li>
+                                <li>季度产品设计工具操作考核得分≥98</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="tr-bg">
+                        <td style="width: 10%" class=" center" rowspan="5">协调与沟通</td>
+                        <td style="width: 20%" class=" center" rowspan="5">工作汇报情况</td>
+                        <td style="width: 20%" class=" center" rowspan="5">指是否及时与上级领导沟通，汇报生产相关情况。</td>
+                        <td style="width: 10%" class=" center" rowspan="5">10（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>很少主动跟领导汇报，除非上级领导主动找到才会汇报，并且需要领导主动追问才能汇报全面，准确性也有待考证</li>
+                                <li>一个月跟领导汇报一次，汇报内容还算准确，但是内容不全面，需要领导追问核实</li>
+                                <li>基本上半个月跟领导汇报一次，沟通生产相关情况，汇报内容基本准确，但是不够全面</li>
+                                <li>至少一周与上级领导沟通一次，汇报生产相关情况，情况汇报比较全面准确</li>
+                                <li>及时与上级领导沟通，汇报生产相关情况，情况汇报准确详细</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+        <div style="margin: 10px auto; font-size: 18px; color: #428bca; border-bottom: 1px solid #999999; padding-bottom: 5px;">岗位：普通研发人员</div>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr class="blue-bg">
+                <td class="center" style="width: 10%">评价维度</td>
+                <td class="center" style="width: 20%">指标名称</td>
+                <td class="center" style="width: 20%">指标定义</td>
+                <td class="center" style="width: 10%">权重（%）</td>
+                <td class="center" style="width: 40%">等级</td>
+                
+            </tr>
+            </tbody>
+        </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="tr-bg">
+                        <td style="width: 10%" class=" center" rowspan="5">产品研发任务</td>
+                        <td style="width: 20%" class=" center" rowspan="5">产品形象设计</td>
+                        <td style="width: 20%" class=" center" rowspan="5">根据市场需求和审美趋势，设计故事机外形，并持续改进。指产品外形是否受到消费者肯定，在产品下线后是否定期进行外形改进。</td>
+                        <td style="width: 10%" class=" center" rowspan="5">60（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>产品形象严重不符合大众审美，对产品外形的改善每季度不足1次</li>
+                                <li>产品形象不出彩，对产品外形的改善每季度不足1次</li>
+                                <li>产品形象符合大众审美，每季度都根据市场调研信息对产品外形进行至少1次改善</li>
+                                <li>产品形象符合大众审美，每季度都根据市场调研信息对产品外形进行至少2次改善</li>
+                                <li>产品形象紧跟市场潮流，每季度都根据市场调研信息对产品外形进行至少3次改善</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="">
+                        <td style="width: 10%" class=" center" rowspan="5">专业素质培养</td>
+                        <td style="width: 20%" class=" center" rowspan="5">产品设计工具操作</td>
+                        <td style="width: 20%" class=" center" rowspan="5">指员工能否运用各种产品设计工具，熟练操作整个设计流程。依据本期产品设计工具使用的考核成绩打分。</td>
+                        <td style="width: 10%" class=" center" rowspan="5">30（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>季度产品设计工具操作考核得分＜86</li>
+                                <li>86≤季度产品设计工具操作考核得分＜90</li>
+                                <li>90≤季度产品设计工具操作考核得分＜94</li>
+                                <li>94≤季度产品设计工具操作考核得分＜98</li>
+                                <li>季度产品设计工具操作考核得分≥98</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="tr-bg">
+                        <td style="width: 10%" class=" center" rowspan="5">协调与沟通</td>
+                        <td style="width: 20%" class=" center" rowspan="5">产品设计想法沟通</td>
+                        <td style="width: 20%" class=" center" rowspan="5">指员工能否与客户、部门同事及生产部门及时沟通产品设计方面的问题。</td>
+                        <td style="width: 10%" class=" center" rowspan="5">10（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>就产品设计方面的问题与客户、部门同事及生产部门完全不能够沟通，对于设计生产中的疑问未能及时反馈的次数在6次以上</li>
+                                <li>就产品设计方面的问题与客户、部门同事及生产部门沟通较少，对于设计生产中的疑问未能及时反馈的次数在6次以下（包括6次）</li>
+                                <li>就产品设计方面的问题与客户、部门同事及生产部门保持定期的沟通，对于设计生产中的疑问未能及时反馈的次数在4次以下（包括4次）</li>
+                                <li>就产品设计方面的问题与客户、部门同事及生产部门保持良好的沟通，对于设计生产中的疑问未能及时反馈的次数在2次以下（包括2次）</li>
+                                <li>能够与客户、部门同事及生产部门及时沟通产品设计方面的问题，对于设计生产中的疑问能够及时解答</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+        <div style="margin: 10px auto; font-size: 18px; color: #428bca; border-bottom: 1px solid #999999; padding-bottom: 5px;">岗位：普通销售人员</div>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr class="blue-bg">
+                <td class="center" style="width: 10%">评价维度</td>
+                <td class="center" style="width: 20%">指标名称</td>
+                <td class="center" style="width: 20%">指标定义</td>
+                <td class="center" style="width: 10%">权重（%）</td>
+                <td class="center" style="width: 40%">等级</td>
+                
+            </tr>
+            </tbody>
+        </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="tr-bg">
+                        <td style="width: 10%" class=" center" rowspan="5">工作任务</td>
+                        <td style="width: 20%" class=" center" rowspan="5">销售增长率</td>
+                        <td style="width: 20%" class=" center" rowspan="5">销售增长率=(本期销售量-上期销售量)/上期销售量</td>
+                        <td style="width: 10%" class=" center" rowspan="5">25（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>销售增长率＜5% </li>
+                                <li>5%＜销售增长率≤10%</li>
+                                <li>10%＜销售增长率≤15%</li>
+                                <li>15%＜销售增长率≤20%</li>
+                                <li>销售增长率＞20%</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="">
+                        <td style="width: 10%" class=" center" rowspan="5">工作任务</td>
+                        <td style="width: 20%" class=" center" rowspan="5">市场调研报告的准确性</td>
+                        <td style="width: 20%" class=" center" rowspan="5">市场调研报告信息的正确性和完整性</td>
+                        <td style="width: 10%" class=" center" rowspan="5">35（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>制作的市场调研报告内容非常敷衍，信息分析逻辑混乱，没有参考价值</li>
+                                <li>制作的市场调研报告内容不够完整，信息分析也不够准确,参考价值低</li>
+                                <li>制作的市场调研报告内容有少部分缺漏，基于现有调查内容分析得到的信息比较准确，具有一定的参考价值</li>
+                                <li>制作的市场调研报告内容比较完整，信息分析比较准确，参考价值较高</li>
+                                <li>制作的市场调研报告内容非常完整，信息分析也非常准确，参考价值极高</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="tr-bg">
+                        <td style="width: 10%" class=" center" rowspan="5">客户管理</td>
+                        <td style="width: 20%" class=" center" rowspan="5">老客户流失率</td>
+                        <td style="width: 20%" class=" center" rowspan="5">老客户流失数量与新老顾客总量之比</td>
+                        <td style="width: 10%" class=" center" rowspan="5">40（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>老客户流失率＞15%</li>
+                                <li>10%＜老客户流失率≤15%</li>
+                                <li>5%＜老客户流失率≤10%</li>
+                                <li>0＜老客户流失率≤5%</li>
+                                <li>老客户流失率=0</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+        <div style="margin: 10px auto; font-size: 18px; color: #428bca; border-bottom: 1px solid #999999; padding-bottom: 5px;">岗位：高级销售人员</div>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr class="blue-bg">
+                <td class="center" style="width: 10%">评价维度</td>
+                <td class="center" style="width: 20%">指标名称</td>
+                <td class="center" style="width: 20%">指标定义</td>
+                <td class="center" style="width: 10%">权重（%）</td>
+                <td class="center" style="width: 40%">等级</td>
+                
+            </tr>
+            </tbody>
+        </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="tr-bg">
+                        <td style="width: 10%" class=" center" rowspan="5">工作任务</td>
+                        <td style="width: 20%" class=" center" rowspan="5">新客户开发数量</td>
+                        <td style="width: 20%" class=" center" rowspan="5">本期新开发客户的数量</td>
+                        <td style="width: 10%" class=" center" rowspan="5">25（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>新开发客户0-5个</li>
+                                <li>新开发客户6-10个</li>
+                                <li>新开发客户11-15个</li>
+                                <li>新开发客户16-20个</li>
+                                <li>新开发客户21个及以上</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="">
+                        <td style="width: 10%" class=" center" rowspan="5"> 客户管理</td>
+                        <td style="width: 20%" class=" center" rowspan="5">客户回访情况</td>
+                        <td style="width: 20%" class=" center" rowspan="5">本季度回访老客户的次数及提供的售后服务情况</td>
+                        <td style="width: 10%" class=" center" rowspan="5">15（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>回访5个及以下客户</li>
+                                <li>回访6-10个客户</li>
+                                <li>回访11-15个客户</li>
+                                <li>回访16-20个客户</li>
+                                <li>回访21个以上客户</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+                <table style="page-break-inside: avoid;">
+                    <tbody>
+                    <tr class="tr-bg">
+                        <td style="width: 10%" class=" center" rowspan="5">工作能力</td>
+                        <td style="width: 20%" class=" center" rowspan="5">沟通能力</td>
+                        <td style="width: 20%" class=" center" rowspan="5">准确理解客户表达含义以及成功推荐产品的次数</td>
+                        <td style="width: 10%" class=" center" rowspan="5">60（%）</td>
+                        <td style="width: 40%" class="">
+                            <ol style="margin-top: 5px; margin-bottom: 5px; padding-left: 20px;">
+                                <li>在客户的多次补充下，仍难以理解客户的表达含义，本季度成功推荐产品3次及以下</li>
+                                <li>在客户的多次补充下，基本理解客户表达的含义，本季度成功推荐产品4-6次</li>
+                                <li>在客户的详细补充下，准确理解客户表达含义，本季度成功推荐产品7-9次</li>
+                                <li>在客户的简单补充下，准确理解客户表达含义，本季度成功推荐产品10-12次</li>
+                                <li>无需客户补充，准确理解客户表达含义，本季度成功推荐产品13次及以上</li>
+                            </ol>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+
+
+</div>
+
+<!--薪酬管理-->
+<div class="section">
+    <h2>五、薪酬管理</h2>
+    <table style="page-break-inside: avoid;">
+        <thead>
+        <tr >
+            <th class="col1 center">等级</th>
+            <th class="col1 center">区间跨度</th>
+            <th class="col1 center">区间中值</th>
+            <th class="col3 center">职位名称</th>
+            <th class="col2 center">职位评价点数</th>
+            <th class="col2 center">市场薪酬水平</th>
+            <th class="col1 center">比较比率（%）</th>
+            <th class="col1 center">基本工资</th>
+        </tr>
+        </thead>
+        <tbody>
+                <tr >
+
+                    <td style="width: 5%" class="center middle">2</td>
+                    <td style="width: 10%" class="center middle tr-bg">711 ~ 800</td>
+                    <td style="width: 8%"class="center middle">755</td>
+                    <td style="width: 5%" class="center middle tr-bg">高级生产</td>
+                    <td class="center middle">720</td>
+                    <td class="center middle tr-bg">22222</td>
+                    <td class="center middle">3.4</td>
+                    <td class="center middle tr-bg">22222</td>
+                </tr>
+                <tr >
+
+                    <td style="width: 5%" class="center middle">2</td>
+                    <td style="width: 10%" class="center middle tr-bg">711 ~ 800</td>
+                    <td style="width: 8%"class="center middle">755</td>
+                    <td style="width: 5%" class="center middle tr-bg">高级研发</td>
+                    <td class="center middle">800</td>
+                    <td class="center middle tr-bg">32223</td>
+                    <td class="center middle">2.34</td>
+                    <td class="center middle tr-bg">32223</td>
+                </tr>
+                <tr >
+
+                    <td style="width: 5%" class="center middle">2</td>
+                    <td style="width: 10%" class="center middle tr-bg">711 ~ 800</td>
+                    <td style="width: 8%"class="center middle">755</td>
+                    <td style="width: 5%" class="center middle tr-bg">高级销售</td>
+                    <td class="center middle">720</td>
+                    <td class="center middle tr-bg">35082</td>
+                    <td class="center middle">2.15</td>
+                    <td class="center middle tr-bg">35082</td>
+                </tr>
+                <tr >
+
+                    <td style="width: 5%" class="center middle">1</td>
+                    <td style="width: 10%" class="center middle tr-bg">620 ~ 710</td>
+                    <td style="width: 8%"class="center middle">665</td>
+                    <td style="width: 5%" class="center middle tr-bg">普通生产</td>
+                    <td class="center middle">700</td>
+                    <td class="center middle tr-bg">10515</td>
+                    <td class="center middle">6.32</td>
+                    <td class="center middle tr-bg">10515</td>
+                </tr>
+                <tr >
+
+                    <td style="width: 5%" class="center middle">1</td>
+                    <td style="width: 10%" class="center middle tr-bg">620 ~ 710</td>
+                    <td style="width: 8%"class="center middle">665</td>
+                    <td style="width: 5%" class="center middle tr-bg">普通研发</td>
+                    <td class="center middle">620</td>
+                    <td class="center middle tr-bg">21654</td>
+                    <td class="center middle">3.07</td>
+                    <td class="center middle tr-bg">21654</td>
+                </tr>
+                <tr >
+
+                    <td style="width: 5%" class="center middle">1</td>
+                    <td style="width: 10%" class="center middle tr-bg">620 ~ 710</td>
+                    <td style="width: 8%"class="center middle">665</td>
+                    <td style="width: 5%" class="center middle tr-bg">普通销售</td>
+                    <td class="center middle">640</td>
+                    <td class="center middle tr-bg">15888</td>
+                    <td class="center middle">4.19</td>
+                    <td class="center middle tr-bg">15888</td>
+                </tr>
+
+        </tbody>
+    </table>
+</div>
+
+<!--培训与开发-->
+<div class="section">
+    <h2>六、培训与开发</h2>
+
+            <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+
+                <td class="padding-10">
+                    <span class="blue">岗位：</span>
+                    <span class="blue">普通生产人员</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训需求分析：</span>
+                    根据公司的战略目标，酷拉皮卡公司要提高综合能力，做高质量玩具的供应商，创造最大客户价值，那么最根本的就要从提高产品质量方面入手，为了保障企业效益，还要严格控制生产成本，这就需要对生产人员进行技能培训，和生产成本控制的指导；同时因为要不断地研发迎合消费者对产品功能的需求，研发人员和生产人员之间顺畅的沟通将有效的保障产品与设计的一致性，因此还需要对生产人员的沟通能力进行训练。
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训课程设计：</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr style="font-weight: bold">
+                <td class="col3 center middle top-border-none">课程内容</td>
+                <td class="col3 center middle top-border-none">教师角色</td>
+                <td class="col3 center middle top-border-none">学生角色</td>
+                <td class="col3 center middle top-border-none">时间安排</td>
+            </tr>
+            </tbody>
+        </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">公司安全规章制度讲解</td>
+                    <td class="col3 center middle top-border-none">宣讲</td>
+                    <td class="col3 center middle top-border-none">倾听</td>
+                    <td class="col3 center middle top-border-none">9:00-9:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">9:50-10:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">行业最新生产技术介绍</td>
+                    <td class="col3 center middle top-border-none">宣讲、答疑</td>
+                    <td class="col3 center middle top-border-none">倾听、提问</td>
+                    <td class="col3 center middle top-border-none">10:00-11:40</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">午餐、休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">11:40-13:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">如何配合研发部门打样</td>
+                    <td class="col3 center middle top-border-none">主持</td>
+                    <td class="col3 center middle top-border-none">讨论、分享</td>
+                    <td class="col3 center middle top-border-none">13:00-13:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">13:50-14:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">怎么有效控制生产成本</td>
+                    <td class="col3 center middle top-border-none">宣讲、互动答疑</td>
+                    <td class="col3 center middle top-border-none">倾听、提问</td>
+                    <td class="col3 center middle top-border-none">14:00-15:40</td>
+                </tr>
+                </tbody>
+            </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td colspan="4" class="padding-10 top-border-none">
+                    <span class="blue">培训费用统计：</span>
+                            
+                                <p>岗位总培训费用：130000.00 元 </p>
+                                <p>岗位人均培训费用：20000.00 元</p>
+                            
+
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训效果评估：</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table>
+            <thead>
+            <tr style="page-break-inside: avoid;">
+                <th style="width: 5%">评估方向</th>
+                <th>评估方式</th>
+                <th>预期培训效果</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr style="page-break-inside: avoid;">
+                <td>学习</td>
+                <td>
+                    <span class="span-title">问卷法</span>
+                    <br/>
+                    学习评估用来衡量学员对原理、知识、技术和技能的掌握程度，即被培训者是否掌握了培训目标中要求他们学会的东西。学习评估一般采用问卷法，通过测试的形式，评估被培训者是否掌握了培训的内容。对于学习的评估通常采用问卷法，通过一份测试问卷，可以测试出被培训者是否掌握了需要其掌握的知识、技能等培训内容。
+                </td>
+                <td>
+                    培训中所学到的知识和技能都运用在了工作中，生产效率和合格率有明显的提升，成本控制更好。
+                </td>
+            </tr>
+            <tr class="tr-bg" style="page-break-inside: avoid;">
+                <td>反应</td>
+                <td>
+                    <span class="span-title">问卷法</span>
+                    <br/>
+                    反应评估是指被培训人员的意见反馈。即被培训者对培训活动的整体感受、态度及意见，他们的这些反应可以作为评价培训效果的依据。反应评估通常采用问卷法和访谈法进行评估，访谈法比较费时费力，且被培训者往往有所顾忌，不会提供真实的信息。因此，此次生产人员的反应评估以一份调查问卷的形式调查被培训者的意见，这在一定能程度上可以作为评估培训效果的依据。
+                </td>
+                <td>
+                    公司希望整个培训活动比较活跃，培训师和被培训者有较多的互动，保证培训的内容准确、高效的传递给被培训者，被培训者积极配合培训。
+                </td>
+            </tr>
+            <tr style="page-break-inside: avoid;">
+                <td>行为</td>
+                <td>
+                    <span class="span-title">模拟和测试</span>
+                    <br/>
+                    行为评估是评估经过培训后员工在行为上的改变，即被培训者是否在实际的工作中是否运用了从培训中学到的东西。行为评估使用最多的方法是直接观察法和模拟测试法，对普通生产人员的行为评估采用模拟和测试法，通过测试、情景模拟，评估生产人员的生产行为是否得到提升。
+                </td>
+                <td>
+                    培训后，在生产过程中生产人员能改变过去的生产习惯，采用培训中学习的生产工艺进行科学、合理、高效的生产，确保高效工作的同时达到产品质量要求，并将生产成本控制在预算内。
+                </td>
+            </tr>
+            <tr class="tr-bg" style="page-break-inside: avoid;">
+                <td>结果</td>
+                <td>
+                    <span class="span-title">档案记录分析</span>
+                    <br/>
+                    结果评估是评估企业培训的投资回报率，即培训是否改善了组织的绩效，这涉及对组织绩效改进的监控。对结果的评估通常采用档案记录分析，通过将培训后的组织绩效和培训前的组织绩效进行对比，评估培训是否改善了组织的绩效。
+                </td>
+                <td>
+                    公司期望，通过培训普通生产人员在生产质量、成本管理两个方面有一定的提升，以保证公司的产品符合市场的需求，并获得较高的利润。
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+
+                <td class="padding-10">
+                    <span class="blue">岗位：</span>
+                    <span class="blue">高级生产人员</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训需求分析：</span>
+                    根据公司的战略目标，酷拉皮卡公司要提高综合能力，做高质量玩具的供应商，创造最大客户价值，那么最根本的就要从提高产品质量方面入手，为了保障企业效益，还要严格控制生产成本，这就需要对生产人员进行技能培训，和生产成本控制的指导；同时因为要不断地研发迎合消费者对产品功能的需求，研发人员和生产人员之间顺畅的沟通将有效的保障产品与设计的一致性，因此还需要对生产人员的沟通能力进行训练。针对高级生产人员，还需要增强他们对项目进度的管控能力。
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训课程设计：</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr style="font-weight: bold">
+                <td class="col3 center middle top-border-none">课程内容</td>
+                <td class="col3 center middle top-border-none">教师角色</td>
+                <td class="col3 center middle top-border-none">学生角色</td>
+                <td class="col3 center middle top-border-none">时间安排</td>
+            </tr>
+            </tbody>
+        </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">行业最新生产技术介绍</td>
+                    <td class="col3 center middle top-border-none">宣讲</td>
+                    <td class="col3 center middle top-border-none">倾听</td>
+                    <td class="col3 center middle top-border-none">10:00-10:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">10:50-11:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">最新智能玩具设计工艺研讨</td>
+                    <td class="col3 center middle top-border-none">宣讲、互动答疑</td>
+                    <td class="col3 center middle top-border-none">倾听、提问</td>
+                    <td class="col3 center middle top-border-none">11:00-11:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">午餐、休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">11:50-13:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">生产项目管理</td>
+                    <td class="col3 center middle top-border-none">宣讲</td>
+                    <td class="col3 center middle top-border-none">倾听</td>
+                    <td class="col3 center middle top-border-none">13:00-13:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">13:50-14:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">怎么有效控制生产成本</td>
+                    <td class="col3 center middle top-border-none">宣讲、互动答疑</td>
+                    <td class="col3 center middle top-border-none">倾听、提问</td>
+                    <td class="col3 center middle top-border-none">14:00-14:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">14:50-15:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">如何保证智能玩具生产的质量</td>
+                    <td class="col3 center middle top-border-none">宣讲、互动答疑</td>
+                    <td class="col3 center middle top-border-none">倾听、提问</td>
+                    <td class="col3 center middle top-border-none">15:00-15:50</td>
+                </tr>
+                </tbody>
+            </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td colspan="4" class="padding-10 top-border-none">
+                    <span class="blue">培训费用统计：</span>
+                            
+                                <p>岗位总培训费用：105000.00 元 </p>
+                                <p>岗位人均培训费用：10000.00 元</p>
+                            
+
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训效果评估：</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table>
+            <thead>
+            <tr style="page-break-inside: avoid;">
+                <th style="width: 5%">评估方向</th>
+                <th>评估方式</th>
+                <th>预期培训效果</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr style="page-break-inside: avoid;">
+                <td>学习</td>
+                <td>
+                    <span class="span-title">问卷法</span>
+                    <br/>
+                    学习评估用来衡量学员对原理、知识、技术和技能的掌握程度，即被培训者是否掌握了培训目标中要求他们学会的东西。学习评估一般采用问卷法，通过测试的形式，评估被培训者是否掌握了培训的内容。对于学习的评估通常采用问卷法，通过一份测试问卷，可以测试出被培训者是否掌握了需要其掌握的知识、技能等培训内容。
+                </td>
+                <td>
+                    员工能够更好的掌握先进的生产理念，能够主动思考如何改进生产流程以达到节约成本、节约工时的目的。
+                </td>
+            </tr>
+            <tr class="tr-bg" style="page-break-inside: avoid;">
+                <td>反应</td>
+                <td>
+                    <span class="span-title">问卷法</span>
+                    <br/>
+                    反应评估是指被培训人员的意见反馈。即被培训者对培训活动的整体感受、态度及意见，他们的这些反应可以作为评价培训效果的依据。反应评估通常采用问卷法和访谈法进行评估，访谈法比较费时费力，且被培训者往往有所顾忌，不会提供真实的信息。因此，此次生产人员的反应评估以一份调查问卷的形式调查被培训者的意见，这在一定能程度上可以作为评估培训效果的依据。
+                </td>
+                <td>
+                    培训过程中交流通畅，老师与被培训者，以及被培训者之间都保持着积极高效的互动和沟通，使培训内容准确的传输给被培训者。
+                </td>
+            </tr>
+            <tr style="page-break-inside: avoid;">
+                <td>行为</td>
+                <td>
+                    <span class="span-title">模拟和测试</span>
+                    <br/>
+                    行为评估是评估经过培训后员工在行为上的改变，即被培训者是否在实际的工作中是否运用了从培训中学到的东西。行为评估使用最多的方法是直接观察法和模拟测试法，对普通生产人员的行为评估采用模拟和测试法，通过测试、情景模拟，评估生产人员的生产行为是否得到提升。
+                </td>
+                <td>
+                    员工能够摒弃已有的不利于产品质量、生产成本控制的行为，采用科学、合理的生产线工艺，确保不断提升产品质量。
+                </td>
+            </tr>
+            <tr class="tr-bg" style="page-break-inside: avoid;">
+                <td>结果</td>
+                <td>
+                    <span class="span-title">档案记录分析</span>
+                    <br/>
+                    结果评估是评估企业培训的投资回报率，即培训是否改善了组织的绩效，这涉及对组织绩效改进的监控。对结果的评估通常采用档案记录分析，通过将培训后的组织绩效和培训前的组织绩效进行对比，评估培训是否改善了组织的绩效。
+                </td>
+                <td>
+                    在培训后生产效能和成本控制方面都能得到一定程度的提升，生产计划能够及时完成，以满足市场的需求和公司发展的需要。
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+
+                <td class="padding-10">
+                    <span class="blue">岗位：</span>
+                    <span class="blue">普通研发人员</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训需求分析：</span>
+                    根据公司的战略目标，酷拉皮卡公司要提高综合能力，做高质量玩具的供应商，创造最大客户价值，那么最根本的就要从提高产品质量和功能提升方面入手，因此就对研发团队提出了更高的要求。普通研发人员需要在研发课题成果转化、产品设计、性能测试等方面重点提升，同时需要在工作沟通上提高效率。
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训课程设计：</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr style="font-weight: bold">
+                <td class="col3 center middle top-border-none">课程内容</td>
+                <td class="col3 center middle top-border-none">教师角色</td>
+                <td class="col3 center middle top-border-none">学生角色</td>
+                <td class="col3 center middle top-border-none">时间安排</td>
+            </tr>
+            </tbody>
+        </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">行业最新科研成果及趋势介绍</td>
+                    <td class="col3 center middle top-border-none">宣讲、答疑</td>
+                    <td class="col3 center middle top-border-none">倾听、提问</td>
+                    <td class="col3 center middle top-border-none">10:00-10:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">10:50-11:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">科研成果转化探讨</td>
+                    <td class="col3 center middle top-border-none">宣讲、答疑</td>
+                    <td class="col3 center middle top-border-none">倾听、提问</td>
+                    <td class="col3 center middle top-border-none">11:00-11:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">午餐、休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">12:00-13:30</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">未来智能玩具功能探索</td>
+                    <td class="col3 center middle top-border-none">讨论、解答</td>
+                    <td class="col3 center middle top-border-none">提问、讨论</td>
+                    <td class="col3 center middle top-border-none">13:00-13:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">13:50-14:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">市场调查过程中问题讨论解答</td>
+                    <td class="col3 center middle top-border-none">讨论、解答</td>
+                    <td class="col3 center middle top-border-none">提问、讨论</td>
+                    <td class="col3 center middle top-border-none">14:00-14:50</td>
+                </tr>
+                </tbody>
+            </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td colspan="4" class="padding-10 top-border-none">
+                    <span class="blue">培训费用统计：</span>
+                            
+                                <p>岗位总培训费用：40000.00 元 </p>
+                                <p>岗位人均培训费用：8000.00 元</p>
+                            
+
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训效果评估：</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table>
+            <thead>
+            <tr style="page-break-inside: avoid;">
+                <th style="width: 5%">评估方向</th>
+                <th>评估方式</th>
+                <th>预期培训效果</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr style="page-break-inside: avoid;">
+                <td>学习</td>
+                <td>
+                    <span class="span-title">问卷法</span>
+                    <br/>
+                    学习评估用来衡量学员对原理、知识、技术和技能的掌握程度，即被培训者是否掌握了培训目标中要求他们学会的东西。学习评估一般采用问卷法，通过测试的形式，评估被培训者是否掌握了培训的内容。对于学习的评估通常采用问卷法，通过一份测试问卷，可以测试出被培训者是否掌握了需要其掌握的知识、技能等培训内容。
+                </td>
+                <td>
+                    公司期望学员对培训中所学到的新知识和技能都能够很好的掌握；对消费者调研方法有比较深的认识；并掌握各种沟通技巧。
+                </td>
+            </tr>
+            <tr class="tr-bg" style="page-break-inside: avoid;">
+                <td>反应</td>
+                <td>
+                    <span class="span-title">问卷法</span>
+                    <br/>
+                    反应评估是指被培训人员的意见反馈。即被培训者对培训活动的整体感受、态度及意见，他们的这些反应可以作为评价培训效果的依据。反应评估通常采用问卷法和访谈法进行评估，访谈法比较费时费力，且被培训者往往有所顾忌，不会提供真实的信息。因此，此次生产人员的反应评估以一份调查问卷的形式调查被培训者的意见，这在一定能程度上可以作为评估培训效果的依据。
+                </td>
+                <td>
+                    公司希望整个培训活动比较活跃，培训师和被培训者有较多的互动，保证培训的内容准确、高效的传递给被培训者，被培训者积极配合培训。
+                </td>
+            </tr>
+            <tr style="page-break-inside: avoid;">
+                <td>行为</td>
+                <td>
+                    <span class="span-title">模拟和测试</span>
+                    <br/>
+                    行为评估是评估经过培训后员工在行为上的改变，即被培训者是否在实际的工作中是否运用了从培训中学到的东西。行为评估使用最多的方法是直接观察法和模拟测试法，对普通生产人员的行为评估采用模拟和测试法，通过测试、情景模拟，评估生产人员的生产行为是否得到提升。
+                </td>
+                <td>
+                    经过此次培训，普通研发人员在产品研发活动上有较强的技术创新，运用培训学到的新技术，结合公司的实际状况，研发出性能稳定的高智能产品。
+                </td>
+            </tr>
+            <tr class="tr-bg" style="page-break-inside: avoid;">
+                <td>结果</td>
+                <td>
+                    <span class="span-title">档案记录分析</span>
+                    <br/>
+                    结果评估是评估企业培训的投资回报率，即培训是否改善了组织的绩效，这涉及对组织绩效改进的监控。对结果的评估通常采用档案记录分析，通过将培训后的组织绩效和培训前的组织绩效进行对比，评估培训是否改善了组织的绩效。
+                </td>
+                <td>
+                    研发团队将最新科研成果运用到项目中，研究项目成果能够转化为成品，产品得到了良好的消费者反馈；研发人员能够独立的进行消费者调研工作；研发团队成员间交流沟通更加顺畅高效。
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+
+                <td class="padding-10">
+                    <span class="blue">岗位：</span>
+                    <span class="blue">高级研发人员</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训需求分析：</span>
+                    智能玩具行业的发展日新月异，许多先进的技术层出不穷，一些公司往往今日是行业翘楚，明日就被原先不知名的企业所取代。因此，酷拉皮卡玩具公司需要时刻保持技术上的领先，不仅需要一批高素质的研发人员，更需要他们有足够的转化能力，将自己的理论技术应用于实践。同时，也需要一个项目管理能力极强、人员管理和激励能力极强的管理者。
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训课程设计：</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr style="font-weight: bold">
+                <td class="col3 center middle top-border-none">课程内容</td>
+                <td class="col3 center middle top-border-none">教师角色</td>
+                <td class="col3 center middle top-border-none">学生角色</td>
+                <td class="col3 center middle top-border-none">时间安排</td>
+            </tr>
+            </tbody>
+        </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">行业最新科研成果及趋势介绍</td>
+                    <td class="col3 center middle top-border-none">宣讲、答疑</td>
+                    <td class="col3 center middle top-border-none">倾听、提问</td>
+                    <td class="col3 center middle top-border-none">10:00-10:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">10:50-11:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">科研成果转化探讨</td>
+                    <td class="col3 center middle top-border-none">宣讲、答疑</td>
+                    <td class="col3 center middle top-border-none">倾听、提问</td>
+                    <td class="col3 center middle top-border-none">11:00-11:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">午餐、休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">11:50-13:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">成功项目为例讲解研发项目管理</td>
+                    <td class="col3 center middle top-border-none">宣讲、答疑</td>
+                    <td class="col3 center middle top-border-none">倾听、提问</td>
+                    <td class="col3 center middle top-border-none">13:00-13:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">13:50-14:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">成功团队的激励方法分享</td>
+                    <td class="col3 center middle top-border-none">讨论、解答</td>
+                    <td class="col3 center middle top-border-none">提问、讨论</td>
+                    <td class="col3 center middle top-border-none">14:00-14:50</td>
+                </tr>
+                </tbody>
+            </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td colspan="4" class="padding-10 top-border-none">
+                    <span class="blue">培训费用统计：</span>
+                            
+                                <p>岗位总培训费用：45000.00 元 </p>
+                                <p>岗位人均培训费用：9000.00 元</p>
+                            
+
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训效果评估：</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table>
+            <thead>
+            <tr style="page-break-inside: avoid;">
+                <th style="width: 5%">评估方向</th>
+                <th>评估方式</th>
+                <th>预期培训效果</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr style="page-break-inside: avoid;">
+                <td>学习</td>
+                <td>
+                    <span class="span-title">问卷法</span>
+                    <br/>
+                    学习评估用来衡量学员对原理、知识、技术和技能的掌握程度，即被培训者是否掌握了培训目标中要求他们学会的东西。学习评估一般采用问卷法，通过测试的形式，评估被培训者是否掌握了培训的内容。对于学习的评估通常采用问卷法，通过一份测试问卷，可以测试出被培训者是否掌握了需要其掌握的知识、技能等培训内容。
+                </td>
+                <td>
+                    高级研发人员经过培训需要掌握培训中培训师传授的最新研发技术，并根据公司的实际情况，进行技术创新，以提高产品的性能。
+                </td>
+            </tr>
+            <tr class="tr-bg" style="page-break-inside: avoid;">
+                <td>反应</td>
+                <td>
+                    <span class="span-title">问卷法</span>
+                    <br/>
+                    反应评估是指被培训人员的意见反馈。即被培训者对培训活动的整体感受、态度及意见，他们的这些反应可以作为评价培训效果的依据。反应评估通常采用问卷法和访谈法进行评估，访谈法比较费时费力，且被培训者往往有所顾忌，不会提供真实的信息。因此，此次生产人员的反应评估以一份调查问卷的形式调查被培训者的意见，这在一定能程度上可以作为评估培训效果的依据。
+                </td>
+                <td>
+                    公司希望整个培训活动比较活跃，培训师和被培训者有较多的互动，保证培训的内容准确、高效的传递给被培训者，被培训者积极配合培训。
+                </td>
+            </tr>
+            <tr style="page-break-inside: avoid;">
+                <td>行为</td>
+                <td>
+                    <span class="span-title">模拟和测试</span>
+                    <br/>
+                    行为评估是评估经过培训后员工在行为上的改变，即被培训者是否在实际的工作中是否运用了从培训中学到的东西。行为评估使用最多的方法是直接观察法和模拟测试法，对普通生产人员的行为评估采用模拟和测试法，通过测试、情景模拟，评估生产人员的生产行为是否得到提升。
+                </td>
+                <td>
+                    培训后，高级研发人员将前沿科研成果运用到项目研发中，并有力的排除研发过程中遇到的问题，推进项目的进程，并通过有效的组织协调和沟通，突破项目瓶颈，探讨出新的研发思路，并缩短研发周期。
+                </td>
+            </tr>
+            <tr class="tr-bg" style="page-break-inside: avoid;">
+                <td>结果</td>
+                <td>
+                    <span class="span-title">档案记录分析</span>
+                    <br/>
+                    结果评估是评估企业培训的投资回报率，即培训是否改善了组织的绩效，这涉及对组织绩效改进的监控。对结果的评估通常采用档案记录分析，通过将培训后的组织绩效和培训前的组织绩效进行对比，评估培训是否改善了组织的绩效。
+                </td>
+                <td>
+                    公司期望通过培训，研发团队可以在已有产品的基础上，研发出比较有竞争性的产品，在产品质量上领先于市场。
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+
+                <td class="padding-10">
+                    <span class="blue">岗位：</span>
+                    <span class="blue">普通销售人员</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训需求分析：</span>
+                    在竞争激烈的市场环境中，酷拉皮卡玩具公司要保住并抢占更多市场份额，就要求销售团队不仅要提高销售能力，还要能进行营销策划，加大市场宣传力度。因此作为普通销售人员不仅要具备优秀的销售能力，还需要有一定的市场分析能力与消费者心理解读能力。这样才能够紧跟市场的变化，让公司不被时代淘汰。
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训课程设计：</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr style="font-weight: bold">
+                <td class="col3 center middle top-border-none">课程内容</td>
+                <td class="col3 center middle top-border-none">教师角色</td>
+                <td class="col3 center middle top-border-none">学生角色</td>
+                <td class="col3 center middle top-border-none">时间安排</td>
+            </tr>
+            </tbody>
+        </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">相关国家、地方性政策解读</td>
+                    <td class="col3 center middle top-border-none">宣讲</td>
+                    <td class="col3 center middle top-border-none">倾听</td>
+                    <td class="col3 center middle top-border-none">10:00-10:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">10:50-11:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">市场研究方法介绍</td>
+                    <td class="col3 center middle top-border-none">宣讲、答疑</td>
+                    <td class="col3 center middle top-border-none">倾听、提问</td>
+                    <td class="col3 center middle top-border-none">11:00-11:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">午餐、休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">11:50-13:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">新产品的特性、功能培训</td>
+                    <td class="col3 center middle top-border-none">宣讲</td>
+                    <td class="col3 center middle top-border-none">倾听</td>
+                    <td class="col3 center middle top-border-none">13:00-13:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">13:50-14:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">如何和消费者拉近距离，获取信任</td>
+                    <td class="col3 center middle top-border-none">讨论、解答</td>
+                    <td class="col3 center middle top-border-none">提问、讨论</td>
+                    <td class="col3 center middle top-border-none">14:00-14:50</td>
+                </tr>
+                </tbody>
+            </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td colspan="4" class="padding-10 top-border-none">
+                    <span class="blue">培训费用统计：</span>
+                            
+                                <p>岗位总培训费用：75000.00 元 </p>
+                                <p>岗位人均培训费用：3000.00 元</p>
+                            
+
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训效果评估：</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table>
+            <thead>
+            <tr style="page-break-inside: avoid;">
+                <th style="width: 5%">评估方向</th>
+                <th>评估方式</th>
+                <th>预期培训效果</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr style="page-break-inside: avoid;">
+                <td>学习</td>
+                <td>
+                    <span class="span-title">问卷法</span>
+                    <br/>
+                    学习评估用来衡量学员对原理、知识、技术和技能的掌握程度，即被培训者是否掌握了培训目标中要求他们学会的东西。学习评估一般采用问卷法，通过测试的形式，评估被培训者是否掌握了培训的内容。对于学习的评估通常采用问卷法，通过一份测试问卷，可以测试出被培训者是否掌握了需要其掌握的知识、技能等培训内容。
+                </td>
+                <td>
+                    了解公司新产品内容与特性，能够熟练展示；能够自主完成市场调查，了解市场趋势等重要信息。能够了解不同群体客户的心理，针对性地制定营销活动。
+                </td>
+            </tr>
+            <tr class="tr-bg" style="page-break-inside: avoid;">
+                <td>反应</td>
+                <td>
+                    <span class="span-title">问卷法</span>
+                    <br/>
+                    反应评估是指被培训人员的意见反馈。即被培训者对培训活动的整体感受、态度及意见，他们的这些反应可以作为评价培训效果的依据。反应评估通常采用问卷法和访谈法进行评估，访谈法比较费时费力，且被培训者往往有所顾忌，不会提供真实的信息。因此，此次生产人员的反应评估以一份调查问卷的形式调查被培训者的意见，这在一定能程度上可以作为评估培训效果的依据。
+                </td>
+                <td>
+                    培训过程中交流通畅，被培训者与培训者之间都保持着积极高效的互动和沟通，使培训内容准确的传输给被培训者。
+                </td>
+            </tr>
+            <tr style="page-break-inside: avoid;">
+                <td>行为</td>
+                <td>
+                    <span class="span-title">模拟和测试</span>
+                    <br/>
+                    行为评估是评估经过培训后员工在行为上的改变，即被培训者是否在实际的工作中是否运用了从培训中学到的东西。行为评估使用最多的方法是直接观察法和模拟测试法，对普通生产人员的行为评估采用模拟和测试法，通过测试、情景模拟，评估生产人员的生产行为是否得到提升。
+                </td>
+                <td>
+                    培训后，普通销售人员能够熟练演示产品并解答消费这的疑问。了解行业趋势和消费者心理，更好的执行市场营销活动。
+                </td>
+            </tr>
+            <tr class="tr-bg" style="page-break-inside: avoid;">
+                <td>结果</td>
+                <td>
+                    <span class="span-title">档案记录分析</span>
+                    <br/>
+                    结果评估是评估企业培训的投资回报率，即培训是否改善了组织的绩效，这涉及对组织绩效改进的监控。对结果的评估通常采用档案记录分析，通过将培训后的组织绩效和培训前的组织绩效进行对比，评估培训是否改善了组织的绩效。
+                </td>
+                <td>
+                    公司期望普通销售人员接受培训后能够以更专业的销售方式与客户接触，并实现销售目的，完成并超越预期的销售计划，帮助公司不断扩大市场份额。
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+
+                <td class="padding-10">
+                    <span class="blue">岗位：</span>
+                    <span class="blue">高级销售人员</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训需求分析：</span>
+                    在竞争激烈的市场环境中，酷拉皮卡玩具公司要保住并抢占更多市场份额，就要求销售团队不仅要提高销售能力，还要能进行营销策划，加大市场宣传力度。因此作为高级销售人员不仅要具备优秀的销售能力，还需要能够率领团队制作高质量的营销策划案，并能够很好的实施。因此对高级销售人员来说，学习的重点应放在提高销售能力方面，并对营销策划的专业知识有更全面深入的掌握，要能带领销售团队制作并执行市场营销活动，实现预期的销售目标。
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训课程设计：</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr style="font-weight: bold">
+                <td class="col3 center middle top-border-none">课程内容</td>
+                <td class="col3 center middle top-border-none">教师角色</td>
+                <td class="col3 center middle top-border-none">学生角色</td>
+                <td class="col3 center middle top-border-none">时间安排</td>
+            </tr>
+            </tbody>
+        </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">最新国家相关政策解读</td>
+                    <td class="col3 center middle top-border-none">宣讲</td>
+                    <td class="col3 center middle top-border-none">倾听</td>
+                    <td class="col3 center middle top-border-none">10:00-10:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">10:50-11:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">行业知名成功营销策划案例分析</td>
+                    <td class="col3 center middle top-border-none">宣讲、答疑</td>
+                    <td class="col3 center middle top-border-none">倾听、提问</td>
+                    <td class="col3 center middle top-border-none">11:00-11:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">午餐、休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">11:50-13:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">消费者需求心理分析</td>
+                    <td class="col3 center middle top-border-none">宣讲、互动答疑</td>
+                    <td class="col3 center middle top-border-none">倾听、提问</td>
+                    <td class="col3 center middle top-border-none">13:00-13:50</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="">
+                    <td class="col3 center middle top-border-none">休息</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">-</td>
+                    <td class="col3 center middle top-border-none">13:50-14:00</td>
+                </tr>
+                </tbody>
+            </table>
+            <table style="page-break-inside: avoid;">
+                <tbody>
+                <tr class="tr-bg">
+                    <td class="col3 center middle top-border-none">高效的市场营销策划原则</td>
+                    <td class="col3 center middle top-border-none">讨论、解答</td>
+                    <td class="col3 center middle top-border-none">提问、讨论</td>
+                    <td class="col3 center middle top-border-none">14:00-14:50</td>
+                </tr>
+                </tbody>
+            </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td colspan="4" class="padding-10 top-border-none">
+                    <span class="blue">培训费用统计：</span>
+                            
+                                <p>岗位总培训费用：75000.00 元 </p>
+                                <p>岗位人均培训费用：5000.00 元</p>
+                            
+
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table style="page-break-inside: avoid;">
+            <tbody>
+            <tr>
+                <td class="padding-10 top-border-none">
+                    <span class="blue">培训效果评估：</span>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+        <table>
+            <thead>
+            <tr style="page-break-inside: avoid;">
+                <th style="width: 5%">评估方向</th>
+                <th>评估方式</th>
+                <th>预期培训效果</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr style="page-break-inside: avoid;">
+                <td>学习</td>
+                <td>
+                    <span class="span-title">访谈法</span>
+                    <br/>
+                    学习评估用来衡量学员对原理、知识、技术和技能的掌握程度，即被培训者是否掌握了培训目标中要求他们学会的东西。学习评估一般采用问卷法，通过测试的形式，评估被培训者是否掌握了培训的内容。对于学习的评估通常采用问卷法，通过一份测试问卷，可以测试出被培训者是否掌握了需要其掌握的知识、技能等培训内容。
+                </td>
+                <td>
+                    能够正确解读国家、地方性政策，了解市场与竞品最新信息，准确解读消费者心理，并制定针对不同消费群体的市场营销活动，组织团队顺利完成。
+                </td>
+            </tr>
+            <tr class="tr-bg" style="page-break-inside: avoid;">
+                <td>反应</td>
+                <td>
+                    <span class="span-title">访谈法</span>
+                    <br/>
+                    反应评估是指被培训人员的意见反馈。即被培训者对培训活动的整体感受、态度及意见，他们的这些反应可以作为评价培训效果的依据。反应评估通常采用问卷法和访谈法进行评估，访谈法比较费时费力，且被培训者往往有所顾忌，不会提供真实的信息。因此，此次生产人员的反应评估以一份调查问卷的形式调查被培训者的意见，这在一定能程度上可以作为评估培训效果的依据。
+                </td>
+                <td>
+                    培训过程中交流通畅，老师与被培训者，以及培训者之间都保持着积极高效的互动和沟通，使培训内容准确的传输给被培训者。
+                </td>
+            </tr>
+            <tr style="page-break-inside: avoid;">
+                <td>行为</td>
+                <td>
+                    <span class="span-title">访谈法</span>
+                    <br/>
+                    行为评估是评估经过培训后员工在行为上的改变，即被培训者是否在实际的工作中是否运用了从培训中学到的东西。行为评估使用最多的方法是直接观察法和模拟测试法，对普通生产人员的行为评估采用模拟和测试法，通过测试、情景模拟，评估生产人员的生产行为是否得到提升。
+                </td>
+                <td>
+                    培训后，高级销售人员尝试用学习到的营销策划技巧针对目前营销环境和消费者的需求指导团队成员制作营销策划案，并能有力地推动策划进程。
+                </td>
+            </tr>
+            <tr class="tr-bg" style="page-break-inside: avoid;">
+                <td>结果</td>
+                <td>
+                    <span class="span-title">访谈法</span>
+                    <br/>
+                    结果评估是评估企业培训的投资回报率，即培训是否改善了组织的绩效，这涉及对组织绩效改进的监控。对结果的评估通常采用档案记录分析，通过将培训后的组织绩效和培训前的组织绩效进行对比，评估培训是否改善了组织的绩效。
+                </td>
+                <td>
+                    公司期望高级销售人员接受培训后能够以更专业的销售方式与客户接触，并实现销售目的，完成并超越预期的销售计划，帮助公司不断扩大市场份额。
+                </td>
+            </tr>
+            </tbody>
+        </table>
+
+
+</div>
+</div>
+</body>
+</html>
